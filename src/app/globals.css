@@ -1,0 +1,224 @@
+@import url("https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&family=Onest:wght@300;400;500;600&display=swap");
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #0a0a08;
+  color: #f0ede6;
+  font-family: "Onest", sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+.font-display {
+  font-family: "Unbounded", sans-serif;
+  font-weight: 900;
+}
+
+.outlined-hero {
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.18);
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes fadeRight {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-33.33%);
+  }
+}
+
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(6px);
+  }
+}
+
+.anim-1 {
+  animation: fadeUp 0.8s 0.1s both;
+}
+
+.anim-2 {
+  animation: fadeUp 0.8s 0.3s both;
+}
+
+.anim-3 {
+  animation: fadeUp 0.8s 0.5s both;
+}
+
+.anim-4 {
+  animation: fadeUp 0.8s 0.7s both;
+}
+
+.anim-r {
+  animation: fadeRight 0.8s 0.9s both;
+}
+
+.bounce {
+  animation: bounce 2s ease-in-out infinite;
+}
+
+.marquee {
+  animation: marquee 22s linear infinite;
+}
+
+.svc-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: #2563eb;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s ease;
+}
+
+.svc-card:hover::before {
+  transform: scaleX(1);
+}
+
+.svc-card:hover {
+  background: #111110;
+}
+
+.svc-card:hover .svc-icon {
+  border-color: #2563eb;
+  transform: rotate(-6deg);
+}
+
+.hero-glow {
+  background:
+    radial-gradient(
+      ellipse 70% 50% at 70% 40%,
+      rgba(37, 99, 235, 0.13) 0%,
+      transparent 60%
+    ),
+    radial-gradient(
+      ellipse 50% 40% at 20% 80%,
+      rgba(13, 148, 136, 0.08) 0%,
+      transparent 50%
+    );
+}
+
+.hero-grid::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 80px 80px;
+  -webkit-mask-image: radial-gradient(
+    ellipse 80% 80% at 50% 50%,
+    black 30%,
+    transparent 80%
+  );
+  mask-image: radial-gradient(
+    ellipse 80% 80% at 50% 50%,
+    black 30%,
+    transparent 80%
+  );
+}
+
+.price-featured {
+  border: 2px solid #2563eb;
+  background: linear-gradient(160deg, rgba(37, 99, 235, 0.1) 0%, #181816 60%);
+}
+
+.cta-blob {
+  background: radial-gradient(
+    ellipse,
+    rgba(37, 99, 235, 0.15) 0%,
+    transparent 70%
+  );
+}
+
+.step-c:hover {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #fff;
+}
+
+.hero-button-shadow {
+  box-shadow: 0 0 40px rgba(37, 99, 235, 0.3);
+}
+
+body,
+a,
+button {
+  cursor: none;
+}
+
+.cursor-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 8px;
+  height: 8px;
+  background: #fff;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  mix-blend-mode: difference;
+}
+
+.cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 36px;
+  height: 36px;
+  border: 1.5px solid rgba(255, 255, 255, 0.55);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  mix-blend-mode: difference;
+  transition:
+    width 0.25s,
+    height 0.25s;
+}
+
+.cursor-ring.big {
+  width: 58px;
+  height: 58px;
+}
