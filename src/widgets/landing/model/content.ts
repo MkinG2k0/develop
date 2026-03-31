@@ -31,6 +31,12 @@ export interface FaqItem {
   answer: string;
 }
 
+export interface ProjectItem {
+  name: string;
+  description: string;
+  url: string;
+}
+
 export const TELEGRAM_URL = "https://t.me/double_cumboy";
 export const PHONE_URL = "tel:+79679391527";
 
@@ -202,5 +208,20 @@ export const faqItems: FaqItem[] = [
     question: "Как происходит передача сайта?",
     answer:
       "Передаю все исходники кода, доступы к хостингу, домену и CMS. Сайт полностью ваш - никаких зависимостей от меня.",
+  },
+];
+
+export const projectItems: ProjectItem[] = [
+  {
+    name: "Napoli — Зеркала и интерьер",
+    description:
+      "Премиальные зеркала на заказ: каталог, калькулятор, акцент на качестве и установке.",
+    url: "https://zerkalanapoli.ru/",
+  },
+  {
+    name: "Тойхана — Банкетные залы",
+    description:
+      "Каталог и бронирование банкетных залов Махачкалы и Дагестана с фильтрами и заявками.",
+    url: "https://toyhana.vercel.app/",
   },
 ];

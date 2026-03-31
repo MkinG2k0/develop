@@ -14,6 +14,7 @@ import {
   services,
   TELEGRAM_URL,
 } from "@/widgets/landing/model/content";
+import { ProjectsSection } from "@/widgets/landing/ui/projects-section";
 import { SectionTitle } from "@/widgets/landing/ui/section-title";
 import { CustomCursor } from "./mouse";
 
@@ -32,6 +33,14 @@ const NavBar = () => {
         К<span className="text-blue-500">.</span>Муталимов
       </a>
       <ul className="m-0 hidden list-none gap-9 p-0 md:flex">
+        <li>
+          <a
+            href="#projects"
+            className="text-sm text-neutral-500 transition-colors hover:text-white"
+          >
+            Проекты
+          </a>
+        </li>
         <li>
           <a
             href="#services"
@@ -473,6 +482,7 @@ export const LandingPage = () => {
       <NavBar />
       <HeroSection />
       <MarqueeSection />
+      <ProjectsSection />
       <ServicesSection />
       <ProcessSection />
       <IncludesSection />
